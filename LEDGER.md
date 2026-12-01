@@ -65,3 +65,20 @@ Append-only record of what was added, edited, corrected, reviewed, deleted or pu
 | 2026-10-30 | Edited | Method: open with "What is known so far is the only fact science holds" | 211db54f2b50 | commit | 4d53604ec7a5e811 |
 | 2026-10-30 | Edited | Registry and entry pages: use the Method 0.2 badge line | f2e8263a76fa | commit | 1d48140325c50901 |
 | 2026-10-30 | Edited | Method: opening line in the author's words only | 85f7ea86f0f8 | commit | 20044daf08d35573 |
+| 2026-11-11 | Edited | Links: prioritynexusllc.org replaces the github.io address (Josie 2026-11-11) | 487567bfc64b | commit | 774a84d3273990c3 |
+| 2026-11-11 | Edited | Rebuild entries.js and the generated pages | 011651d95840 | commit | e99e22c71a8fa0e2 |
+| 2026-11-12 | Edited | Priority Nexus site menu as a strip above every page (Josie 2026-11-11) | fa0b38115c8a | commit | cb7eafa30a5c6004 |
+| 2026-11-12 | Edited | School Concept added to the site menu strip | a90376703edf | commit | 0906cd2445e0b730 |
+| 2026-11-12 | Deleted | School Concept removed from the site menu strip | 3f99c72cbff1 | commit | 44c5a758ea4da2be |
+| 2026-11-13 | Edited | Site strip: Limit Breaks, Predators | 1f9bc67ff063 | commit | 981bbf4fef82c57c |
+| 2026-11-13 | Edited | Site strip on the start page: Limit Breaks, Predators | cde3b5ccdadc | commit | 980acc7bd4e65eb4 |
+| 2026-11-14 | Edited | Visit counter on every page (no cookies, nothing kept about the visitor) | 2d3896da2775 | commit | f04e1354c03db285 |
+| 2026-11-14 | Edited | Rebuild entries.js and the generated pages | f6d7c70a9811 | commit | 90bc78077d5dc325 |
+| 2026-11-17 | Edited | Accountability Check gets its own tab and page, with Rules or suggestions | 5e045065644c | commit | 766d025a325330dc |
+| 2026-11-17 | Edited | Rebuild entries.js and the generated pages | 7273365226d7 | commit | be8ace3dd59bc9f3 |
+| 2026-11-17 | Edited | People First by the logo; home doors: Check a company, Check a rule, I'm Hurt, I'm Scared | 601b5ca41ead | commit | 8332b1e8281cd147 |
+| 2026-11-17 | Edited | Rebuild entries.js and the generated pages | fbcda2cbef90 | commit | 9e293341a538cafc |
+| 2026-11-17 | Edited | Phones: Menu button on the site strip; home: the stuck lines bulge as pressure builds | e600d6099d02 | commit | 4164065458d076a6 |
+| 2026-11-17 | Edited | Rebuild entries.js and the generated pages | a1cff01e728d | commit | 10d49c304b6b5cd5 |
+| 2026-11-18 | Edited | Share button on every page: copies the page link | 26e57cdf79be | commit | b43c27526eea56ff |
+| 2026-11-18 | Edited | Rebuild entries.js and the generated pages | f459100e4bbd | commit | 4b4d29f2203d64fa |
